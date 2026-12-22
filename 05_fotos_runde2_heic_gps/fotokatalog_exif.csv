@@ -1,0 +1,26 @@
+﻿Nr;Filnavn;Zone;Tidspunkt;Latitude;Longitude;Kompas_grader_T;Kompas_retning;Linse_35mm;GPS_noejagtighed_m;Plantegning_X_m;Plantegning_Y_m;Beskrivelse
+49;IMG_9149.HEIC;SØ-hjørne / have mod hus;2026:12:22 14:00:20;55.8236000;9.7813250;175.4;S;13;3.5;-3.93;12.90;Ud mod SØ-haven / bag gråt skur
+50;IMG_9150.HEIC;SØ-hjørne / have mod hus;2026:12:22 14:00:26;55.8236167;9.7813028;285.8;VNV;13;4.7;-1.65;13.30;Skråt ind mod bagindgang & husfacade
+51;IMG_9151.HEIC;SØ-hjørne / have mod hus;2026:12:22 14:00:27;55.8236167;9.7812972;312.6;NV;13;4.7;-1.39;13.06;Langs husets forside mod gavlen
+52;IMG_9152.HEIC;Gårdsplads mod facade;2026:12:22 14:00:35;55.8236583;9.7813000;254.9;VSV;13;4.7;1.66;16.56;Fra værkstedet skråt mod hoveddør
+53;IMG_9153.HEIC;Gårdsplads mod facade;2026:12:22 14:00:41;55.8236583;9.7813000;232.0;SV;13;4.7;1.66;16.56;Fra værkstedet mod bagindgang
+54;IMG_9154.HEIC;Gårdsplads mod facade;2026:12:22 14:00:48;55.8236917;9.7812250;221.2;SV;13;19.0;7.61;16.05;Fra trappe-gang direkte mod hoveddør
+55;IMG_9155.HEIC;Gårdsplads mod facade;2026:12:22 14:00:53;55.8236889;9.7812139;213.2;SSV;13;11.5;7.91;15.35;Fra trappe-gang mod hoveddør/bagindgang
+56;IMG_9156.HEIC;Gårdsplads mod facade;2026:12:22 14:01:00;55.8236583;9.7811778;278.6;V;13;8.9;7.22;11.33;Skråt mod forfacade & NV-gavl
+57;IMG_9157.HEIC;Gårdsplads mod facade;2026:12:22 14:01:08;55.8237111;9.7811028;256.0;VSV;13;9.3;14.67;12.39;Mod gavlhjørnet / granitbedet
+58;IMG_9158.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:26;55.8237139;9.7808333;158.0;SSØ;13;7.3;27.15;1.08;Fra indkørslen skråt mod gavl & terrasse
+59;IMG_9159.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:29;55.8237222;9.7808306;136.9;SØ;13;6.5;27.92;1.64;Direkte mod NV-gavlen & p-plads
+60;IMG_9160.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:31;55.8237222;9.7808250;131.1;SØ;13;6.1;28.17;1.40;Direkte mod NV-gavlen & p-plads
+61;IMG_9161.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:34;55.8237333;9.7808583;119.2;ØSØ;13;5.7;27.50;3.73;Skråt ind over p-pladsen mod gavlhjørne
+62;IMG_9162.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:36;55.8237389;9.7808833;56.9;ØNØ;13;5.4;26.78;5.25;Ned ad adgangsvejen langs hækken
+63;IMG_9163.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:44;55.8236889;9.7808389;65.1;ØNØ;13;4.5;24.99;-0.71;På tværs af p-plads/indkørsel mod NØ
+64;IMG_9164.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:52;55.8237139;9.7809111;49.4;NØ;13;4.0;23.61;4.41;Lige ned ad adgangsvejen mod Oensvej
+65;IMG_9165.HEIC;Gavl, P-plads & indkørsel;2026:12:22 14:01:57;55.8237139;9.7809389;131.7;SØ;13;3.8;22.34;5.60;Fra yderkant af p-plads direkte mod gavlen
+66;IMG_9166.HEIC;Langs husmur & retur;2026:12:22 14:02:03;55.8237028;9.7810028;127.6;SØ;13;3.6;18.59;7.44;Ved gavlhjørnet langs fliserækken
+67;IMG_9167.HEIC;Langs husmur & retur;2026:12:22 14:02:12;55.8236722;9.7810944;102.4;ØSØ;13;3.2;12.08;8.88;Langs husmuren mod bagindgang/værksted
+68;IMG_9168.HEIC;Langs husmur & retur;2026:12:22 14:02:19;55.8236306;9.7811833;121.5;ØSØ;13;3.4;4.85;9.31;Ved bagindgang langs muren mod gråt skur
+69;IMG_9169.HEIC;Langs husmur & retur;2026:12:22 14:02:25;55.8236583;9.7811861;52.2;NØ;13;4.1;6.84;11.68;Fra gårdsplads mod udhus/trappe
+70;IMG_9170.HEIC;Langs husmur & retur;2026:12:22 14:02:27;55.8236583;9.7811889;93.0;Ø;13;4.5;6.72;11.80;Fra gårdsplads mod værkstedets facade
+71;IMG_9171.HEIC;Langs husmur & retur;2026:12:22 14:02:29;55.8236611;9.7811889;352.0;N;13;5.8;6.93;12.03;Fra gårdsplads mod thuja-træer & udhus
+72;IMG_9172.HEIC;Gårdsplads mod facade;2026:12:22 14:05:37;55.8237500;9.7812500;221.4;SV;26;12.1;10.92;21.85;Fra pladsen ved udhus/trappe mod hoveddør
+73;IMG_9173.HEIC;Gårdsplads mod facade;2026:12:22 14:05:44;55.8236722;9.7812861;223.7;SV;26;3.5;3.35;17.09;Fra værkstedets forside mod forfacaden

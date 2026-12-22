@@ -1,0 +1,1311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-22T15:25:00.000Z" agent="Gemini" version="24.7.0" type="device">
+  <diagram id="oensvej78_fotokort_v2" name="Plantegning + Fotopositioner (BBR)">
+    <mxGraphModel dx="1470" dy="1410" grid="1" gridSize="15" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1470" pageHeight="1410" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="layer_bg" value="1. Terræn, Skel &amp; Nabo" parent="0" />
+        <mxCell id="layer_new" value="2. Ny belægning, P-plads &amp; Adgangsvej" parent="0" />
+        <mxCell id="layer_bldg" value="3. BBR Eksisterende bygninger [LÅST]" style="locked=1;" parent="0" />
+        <mxCell id="layer_trees" value="4. Træer &amp; Hæk" parent="0" />
+        <mxCell id="layer_cars" value="5. Biler (eksempel)" parent="0" />
+        <mxCell id="layer_labels" value="6. Mål, tekster &amp; Signaturforklaring" parent="0" />
+        <mxCell id="layer_photos" value="7. Fotopositioner &amp; kameraretninger (IMG_9149–9173)" parent="0" />
+        <mxCell id="101" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8C8;strokeColor=none;locked=1;" vertex="1" parent="layer_bg">
+          <mxGeometry x="0" y="0" width="1470" height="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="102" value="Eksisterende terrasse (SV)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E5DFD3;strokeColor=#B8B0A0;strokeWidth=1;fontSize=11;fontColor=#5C574D;locked=1;movable=0;resizable=0;rotatable=0;" vertex="1" parent="layer_bg">
+          <mxGeometry x="295.0" y="159.0" width="480.0" height="81.0" as="geometry" />
+        </mxCell>
+        <mxCell id="103" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9D9D9;strokeColor=#A6A6A6;strokeWidth=1;locked=1;movable=0;resizable=0;rotatable=0;rotation=-14.3;" vertex="1" parent="layer_bg">
+          <mxGeometry x="484.0" y="990.0" width="120.0" height="108.0" as="geometry" />
+        </mxCell>
+        <mxCell id="104" value="Nabo
+Oensvej 76" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D99B78;strokeColor=#9E6342;strokeWidth=1.5;dashed=1;opacity=55;fontSize=11;fontColor=#5C331A;locked=1;movable=0;resizable=0;rotatable=0;rotation=-9;" vertex="1" parent="layer_bg">
+          <mxGeometry x="1246.0" y="855.0" width="195.0" height="435.0" as="geometry" />
+        </mxCell>
+        <mxCell id="105" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#1D4ED8;strokeWidth=3;dashed=1;dashPattern=10 5;rounded=0;locked=1;movable=0;resizable=0;rotatable=0;" edge="1" parent="layer_bg">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1183.0" y="105.0" as="sourcePoint" />
+            <mxPoint x="1210.0" y="1410.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1174.0" y="309.0" />
+              <mxPoint x="1159.0" y="564.0" />
+              <mxPoint x="1147.0" y="819.0" />
+              <mxPoint x="1138.0" y="999.0" />
+              <mxPoint x="1180.0" y="1272.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="106" value="" style="curved=1;endArrow=none;startArrow=none;html=1;strokeColor=#9E9580;strokeWidth=132;rounded=1;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021.0" y="315.0" as="sourcePoint" />
+            <mxPoint x="1054.0" y="1395.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1027.0" y="480.0" />
+              <mxPoint x="1024.0" y="645.0" />
+              <mxPoint x="1003.0" y="795.0" />
+              <mxPoint x="973.0" y="960.0" />
+              <mxPoint x="991.0" y="1125.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="107" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DDD6C5;strokeColor=#9E9580;strokeWidth=2;" vertex="1" parent="layer_new">
+          <mxGeometry x="955.0" y="240.0" width="132.0" height="366.0" as="geometry" />
+        </mxCell>
+        <mxCell id="108" value="" style="curved=1;endArrow=none;startArrow=none;html=1;strokeColor=#DDD6C5;strokeWidth=126;rounded=1;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021.0" y="315.0" as="sourcePoint" />
+            <mxPoint x="1054.0" y="1395.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1027.0" y="480.0" />
+              <mxPoint x="1024.0" y="645.0" />
+              <mxPoint x="1003.0" y="795.0" />
+              <mxPoint x="973.0" y="960.0" />
+              <mxPoint x="991.0" y="1125.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="109" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DDD6C5;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="956.5" y="243.0" width="127.5" height="360.0" as="geometry" />
+        </mxCell>
+        <mxCell id="110" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#A8C98A;strokeColor=#4A6B35;strokeWidth=2;" vertex="1" parent="layer_new">
+          <mxGeometry x="790.0" y="240.0" width="165.0" height="360.0" as="geometry" />
+        </mxCell>
+        <mxCell id="111" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="805.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="805.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="112" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="820.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="113" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="835.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="114" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="850.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="115" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="865.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="865.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="116" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="880.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="880.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="117" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="895.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="895.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="118" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="910.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="910.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="119" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="925.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="925.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="120" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="940.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="121" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="255.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="255.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="122" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="270.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="270.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="123" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="285.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="285.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="124" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="300.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="300.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="125" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="315.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="315.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="126" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="330.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="330.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="127" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="345.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="345.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="128" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="360.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="360.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="129" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="375.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="375.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="130" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="390.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="390.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="131" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="405.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="405.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="132" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="420.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="420.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="133" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="435.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="435.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="134" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="450.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="450.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="135" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="465.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="465.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="136" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="480.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="480.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="137" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="495.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="495.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="138" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="510.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="510.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="139" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="525.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="525.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="140" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="540.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="540.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="141" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="555.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="555.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="142" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="570.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="570.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="143" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#8C9984;strokeWidth=1;opacity=65;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="585.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="585.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="144" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#FFFFFF;strokeWidth=1.5;dashed=1;opacity=80;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="796.0" y="360.0" as="sourcePoint" />
+            <mxPoint x="949.0" y="360.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="145" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#FFFFFF;strokeWidth=1.5;dashed=1;opacity=80;" edge="1" parent="layer_new">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="796.0" y="480.0" as="sourcePoint" />
+            <mxPoint x="949.0" y="480.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="146" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6B5B4B;strokeColor=#4A3E32;strokeWidth=1;" vertex="1" parent="layer_new">
+          <mxGeometry x="280.0" y="480.0" width="45.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="147" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="280.9" y="491.4" width="13.2" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="148" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E11D48;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="284.2" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="149" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="295.9" y="491.4" width="13.2" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="150" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F59E0B;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="299.2" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="151" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="310.9" y="491.4" width="13.2" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="152" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8B5CF6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="314.2" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="153" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6B5B4B;strokeColor=#4A3E32;strokeWidth=1;" vertex="1" parent="layer_new">
+          <mxGeometry x="364.0" y="480.0" width="150.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="154" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="364.9" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="155" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EC4899;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="367.8" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="156" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="378.5" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="157" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="381.5" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="158" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="392.2" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="159" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EF4444;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="395.1" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="160" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="405.8" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="161" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E11D48;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="408.7" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="162" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="419.4" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="163" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F59E0B;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="422.4" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="164" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="433.1" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="165" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8B5CF6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="436.0" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="166" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="446.7" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="167" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EC4899;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="449.6" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="168" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="460.4" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="169" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="463.3" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="170" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="474.0" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="171" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EF4444;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="476.9" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="172" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="487.6" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="173" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E11D48;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="490.5" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="174" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="501.3" y="491.4" width="11.8" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="175" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F59E0B;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="504.2" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="176" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6B5B4B;strokeColor=#4A3E32;strokeWidth=1;" vertex="1" parent="layer_new">
+          <mxGeometry x="556.0" y="480.0" width="234.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="177" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="556.9" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="178" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8B5CF6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="559.9" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="179" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="570.7" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="180" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EC4899;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="573.6" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="181" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="584.4" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="182" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="587.4" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="183" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="598.2" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="184" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EF4444;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="601.1" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="185" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="612.0" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="186" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E11D48;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="614.9" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="187" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="625.7" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="188" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F59E0B;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="628.7" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="189" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="639.5" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="190" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8B5CF6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="642.4" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="191" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="653.3" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="192" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EC4899;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="656.2" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="193" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="667.0" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="194" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="670.0" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="195" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="680.8" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="196" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EF4444;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="683.7" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="197" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="694.5" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="198" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E11D48;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="697.5" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="199" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="708.3" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="200" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F59E0B;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="711.3" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="201" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="722.1" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="202" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#8B5CF6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="725.0" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="203" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="735.8" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="204" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EC4899;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="738.8" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="205" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="749.6" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="206" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#3B82F6;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="752.6" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="207" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="763.4" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="208" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EF4444;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="766.3" y="484.8" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="209" value="" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#A8A29E;strokeColor=#57534E;strokeWidth=0.8;" vertex="1" parent="layer_new">
+          <mxGeometry x="777.1" y="491.4" width="12.0" height="6.6" as="geometry" />
+        </mxCell>
+        <mxCell id="210" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E11D48;strokeColor=none;" vertex="1" parent="layer_new">
+          <mxGeometry x="780.1" y="482.4" width="6.0" height="6.0" as="geometry" />
+        </mxCell>
+        <mxCell id="211" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="283.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="212" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="310.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="213" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="337.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="214" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="364.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="215" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="391.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="216" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="418.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="217" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="445.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="218" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="472.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="219" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="499.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="220" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="526.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="221" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="553.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="222" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="580.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="223" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="607.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="224" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="634.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="225" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="661.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="226" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="688.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="227" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="715.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="228" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="742.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="229" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="769.0" y="498.0" width="18.0" height="33.0" as="geometry" />
+        </mxCell>
+        <mxCell id="230" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="328.0" y="480.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="231" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="480.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="232" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="540.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="233" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="567.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="234" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="594.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="235" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="621.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="236" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="648.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="237" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="675.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="238" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="702.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="239" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="729.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="240" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="756.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="241" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="783.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="242" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;" vertex="1" parent="layer_new">
+          <mxGeometry x="518.5" y="810.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="243" value="Trappe" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B8BFC6;strokeColor=#475569;strokeWidth=1.2;fontSize=10;fontColor=#1E293B;" vertex="1" parent="layer_new">
+          <mxGeometry x="512.5" y="837.0" width="45.0" height="25.5" as="geometry" />
+        </mxCell>
+        <mxCell id="244" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="328.0" y="540.0" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="245" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="325.2" y="566.9" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="246" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="322.4" y="593.7" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="247" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="319.5" y="620.6" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="248" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="316.7" y="647.4" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="249" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="313.9" y="674.3" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="250" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.2;rotation=6.0;" vertex="1" parent="layer_new">
+          <mxGeometry x="311.1" y="701.1" width="33.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="251" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3D444C;strokeColor=#111827;strokeWidth=2.5;locked=1;movable=0;resizable=0;rotatable=0;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="280.0" y="240.0" width="510.0" height="240.0" as="geometry" />
+        </mxCell>
+        <mxCell id="252" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#9CA3AF;strokeWidth=1.5;dashed=1;locked=1;movable=0;resizable=0;rotatable=0;" edge="1" parent="layer_bldg">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280.0" y="360.0" as="sourcePoint" />
+            <mxPoint x="790.0" y="360.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="253" value="Solceller" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E3A5F;strokeColor=#60A5FA;strokeWidth=1;fontColor=#CBD5E1;fontSize=11;locked=1;movable=0;resizable=0;rotatable=0;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="310.0" y="258.0" width="444.0" height="87.0" as="geometry" />
+        </mxCell>
+        <mxCell id="254" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#B94A3E;strokeWidth=4;locked=1;movable=0;resizable=0;rotatable=0;" edge="1" parent="layer_bldg">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280.0" y="477.6" as="sourcePoint" />
+            <mxPoint x="790.0" y="477.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="255" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDE68A;strokeColor=#111827;strokeWidth=1;locked=1;movable=0;resizable=0;rotatable=0;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="328.0" y="469.5" width="33.0" height="10.5" as="geometry" />
+        </mxCell>
+        <mxCell id="256" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FDE68A;strokeColor=#111827;strokeWidth=1;locked=1;movable=0;resizable=0;rotatable=0;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="518.5" y="469.5" width="33.0" height="10.5" as="geometry" />
+        </mxCell>
+        <mxCell id="257" value="Gråt skur
+(del af bygn. 1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#78828C;strokeColor=#1F2937;strokeWidth=2;fontColor=#FFFFFF;fontSize=9.5;fontStyle=1;locked=1;movable=0;resizable=0;rotatable=0;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="196.0" y="378.0" width="84.0" height="102.0" as="geometry" />
+        </mxCell>
+        <mxCell id="258" value="BYGN. 3 — VÆRKSTED
+(ca. 13,1 × 6,1 m)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#523A34;strokeColor=#1F2937;strokeWidth=2;fontColor=#FFFFFF;fontSize=11;fontStyle=1;locked=1;movable=0;resizable=0;rotatable=0;rotation=-21.6;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="201.4" y="706.8" width="183.0" height="393.0" as="geometry" />
+        </mxCell>
+        <mxCell id="259" value="BYGN. 4 — UDHUS / GARAGE
+(ca. 8,5 × 5,3 m)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#27272A;strokeColor=#09090B;strokeWidth=2;fontColor=#FFFFFF;fontSize=10.5;fontStyle=1;locked=1;movable=0;resizable=0;rotatable=0;rotation=-14.3;" vertex="1" parent="layer_bldg">
+          <mxGeometry x="603.4" y="949.5" width="255.0" height="159.0" as="geometry" />
+        </mxCell>
+        <mxCell id="260" value="" style="curved=0;endArrow=none;startArrow=none;html=1;strokeColor=#2D5A27;strokeWidth=36;rounded=1;" edge="1" parent="layer_trees">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1156.0" y="135.0" as="sourcePoint" />
+            <mxPoint x="1138.0" y="1245.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1147.0" y="309.0" />
+              <mxPoint x="1132.0" y="564.0" />
+              <mxPoint x="1120.0" y="819.0" />
+              <mxPoint x="1111.0" y="999.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="261" value="" style="curved=0;endArrow=none;startArrow=none;html=1;strokeColor=#4A7C44;strokeWidth=22;dashed=1;dashPattern=8 4;" edge="1" parent="layer_trees">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1156.0" y="135.0" as="sourcePoint" />
+            <mxPoint x="1138.0" y="1245.0" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1147.0" y="309.0" />
+              <mxPoint x="1132.0" y="564.0" />
+              <mxPoint x="1120.0" y="819.0" />
+              <mxPoint x="1111.0" y="999.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="262" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E5E2E;strokeColor=#1B3B1B;strokeWidth=1.5;" vertex="1" parent="layer_trees">
+          <mxGeometry x="704.5" y="670.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="263" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E5E2E;strokeColor=#1B3B1B;strokeWidth=1.5;" vertex="1" parent="layer_trees">
+          <mxGeometry x="752.5" y="682.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="264" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E5E2E;strokeColor=#1B3B1B;strokeWidth=1.5;" vertex="1" parent="layer_trees">
+          <mxGeometry x="800.5" y="694.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="265" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2E5E2E;strokeColor=#1B3B1B;strokeWidth=1.5;" vertex="1" parent="layer_trees">
+          <mxGeometry x="848.5" y="706.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="266" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#658354;strokeColor=#3B5230;strokeWidth=1.5;dashed=1;" vertex="1" parent="layer_trees">
+          <mxGeometry x="638.5" y="649.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="267" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#658354;strokeColor=#3B5230;strokeWidth=1.5;dashed=1;" vertex="1" parent="layer_trees">
+          <mxGeometry x="893.5" y="760.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="268" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#658354;strokeColor=#3B5230;strokeWidth=1.5;dashed=1;" vertex="1" parent="layer_trees">
+          <mxGeometry x="392.5" y="739.5" width="51.0" height="51.0" as="geometry" />
+        </mxCell>
+        <mxCell id="269" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#527946;strokeColor=#2D4A22;strokeWidth=1.2;opacity=38;" vertex="1" parent="layer_trees">
+          <mxGeometry x="58.0" y="483.0" width="144.0" height="144.0" as="geometry" />
+        </mxCell>
+        <mxCell id="270" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#527946;strokeColor=#2D4A22;strokeWidth=1.2;opacity=38;" vertex="1" parent="layer_trees">
+          <mxGeometry x="58.0" y="219.0" width="132.0" height="132.0" as="geometry" />
+        </mxCell>
+        <mxCell id="271" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#527946;strokeColor=#2D4A22;strokeWidth=1.2;opacity=38;" vertex="1" parent="layer_trees">
+          <mxGeometry x="496.0" y="1146.0" width="138.0" height="138.0" as="geometry" />
+        </mxCell>
+        <mxCell id="272" value="Bil 1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#0F172A;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=10;fontStyle=1;opacity=75;" vertex="1" parent="layer_cars">
+          <mxGeometry x="806.5" y="273.0" width="132.0" height="54.0" as="geometry" />
+        </mxCell>
+        <mxCell id="273" value="" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#93C5FD;strokeColor=none;opacity=60;" vertex="1" parent="layer_cars">
+          <mxGeometry x="836.5" y="279.6" width="25.5" height="40.8" as="geometry" />
+        </mxCell>
+        <mxCell id="274" value="Bil 2" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#1D4ED8;strokeColor=#0F172A;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=10;fontStyle=1;opacity=75;" vertex="1" parent="layer_cars">
+          <mxGeometry x="806.5" y="393.0" width="132.0" height="54.0" as="geometry" />
+        </mxCell>
+        <mxCell id="275" value="" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#93C5FD;strokeColor=none;opacity=60;" vertex="1" parent="layer_cars">
+          <mxGeometry x="836.5" y="399.6" width="25.5" height="40.8" as="geometry" />
+        </mxCell>
+        <mxCell id="276" value="Bil 3" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#64748B;strokeColor=#0F172A;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=10;fontStyle=1;opacity=75;" vertex="1" parent="layer_cars">
+          <mxGeometry x="806.5" y="513.0" width="132.0" height="54.0" as="geometry" />
+        </mxCell>
+        <mxCell id="277" value="" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#93C5FD;strokeColor=none;opacity=60;" vertex="1" parent="layer_cars">
+          <mxGeometry x="836.5" y="519.6" width="25.5" height="40.8" as="geometry" />
+        </mxCell>
+        <mxCell id="278" value="BYGN. 1 — HUS (17,0 m × 8,0 m)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#111827;strokeWidth=1.2;fontColor=#0F172A;fontSize=12;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="415.0" y="369.0" width="240.0" height="40.5" as="geometry" />
+        </mxCell>
+        <mxCell id="279" value="Bagindgang" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1;fontColor=#1E293B;fontSize=9;fontStyle=1;opacity=92;" vertex="1" parent="layer_labels">
+          <mxGeometry x="296.5" y="435.0" width="96.0" height="25.5" as="geometry" />
+        </mxCell>
+        <mxCell id="280" value="Hoveddør" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1;fontColor=#1E293B;fontSize=9;fontStyle=1;opacity=92;" vertex="1" parent="layer_labels">
+          <mxGeometry x="493.0" y="435.0" width="84.0" height="25.5" as="geometry" />
+        </mxCell>
+        <mxCell id="281" value="Granitsten m. blomster (~30 stk.)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1;fontColor=#1E293B;fontSize=9;fontStyle=1;opacity=92;" vertex="1" parent="layer_labels">
+          <mxGeometry x="592.0" y="426.0" width="180.0" height="24.6" as="geometry" />
+        </mxCell>
+        <mxCell id="282" value="P-plads m. græsarmering
+(5,5 × 12,0 m — 3 biler)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1;fontColor=#0F172A;fontSize=10;fontStyle=1;opacity=92;" vertex="1" parent="layer_labels">
+          <mxGeometry x="796.0" y="609.0" width="186.0" height="34.5" as="geometry" />
+        </mxCell>
+        <mxCell id="283" value="Adgangsvej
+med løse sten" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1;fontColor=#0F172A;fontSize=10;fontStyle=1;opacity=92;" vertex="1" parent="layer_labels">
+          <mxGeometry x="1012.0" y="894.0" width="126.0" height="34.5" as="geometry" />
+        </mxCell>
+        <mxCell id="284" value="Matrikelskel (BBR)
+&amp; hæk mod nr. 76" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.2;fontColor=#1E3A8A;fontSize=9.2;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="1186.0" y="420.0" width="144.0" height="34.5" as="geometry" />
+        </mxCell>
+        <mxCell id="285" value="Mod Oensvej ↓" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1;fontColor=#1E293B;fontSize=9;fontStyle=1;opacity=92;" vertex="1" parent="layer_labels">
+          <mxGeometry x="844.0" y="1305.0" width="126.0" height="27.0" as="geometry" />
+        </mxCell>
+        <mxCell id="286" value="17,0 m" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1E293B;strokeWidth=1.5;fontColor=#0F172A;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;rounded=0;" edge="1" parent="layer_labels">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280.0" y="129.0" as="sourcePoint" />
+            <mxPoint x="790.0" y="129.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="287" value="8,0 m" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1E293B;strokeWidth=1.5;fontColor=#0F172A;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;rounded=0;" edge="1" parent="layer_labels">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="154.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="154.0" y="480.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="288" value="5,5 m" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1E293B;strokeWidth=1.5;fontColor=#0F172A;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;rounded=0;" edge="1" parent="layer_labels">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790.0" y="201.0" as="sourcePoint" />
+            <mxPoint x="955.0" y="201.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="289" value="12,0 m
+(8 m + 4 m)" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1E293B;strokeWidth=1.5;fontColor=#0F172A;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;rounded=0;" edge="1" parent="layer_labels">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1012.0" y="240.0" as="sourcePoint" />
+            <mxPoint x="1012.0" y="600.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="290" value="PLANTEGNING &amp; FOTOKORT — OENSVEJ 78, 8700 HORSENS (Matr.nr. 4b)
+Målestok 1:100 (1 m = 30 px i draw.io | gitter = 0,5 m) — BBR-bygninger er LÅST
+25 fotos (IMG_9149–9173) placeret efter EXIF GPS-position &amp; sand kompasretning" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.8;fontColor=#0F172A;fontSize=11;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="20" y="18" width="535" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="291" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1.5;opacity=95;" vertex="1" parent="layer_labels">
+          <mxGeometry x="1353" y="23" width="84" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="292" value="" style="endArrow=block;endFill=1;strokeColor=#0F172A;strokeWidth=2.5;" edge="1" parent="layer_labels">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1379.9" y="49.0" as="sourcePoint" />
+            <mxPoint x="1410.1" y="81.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="293" value="N" style="text;html=1;align=center;verticalAlign=middle;fontColor=#0F172A;fontSize=13;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="1408.1" y="77.0" width="20" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="294" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.2;opacity=96;" vertex="1" parent="layer_labels">
+          <mxGeometry x="20" y="1085" width="315" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="295" value="SIGNATURFORKLARING &amp; FOTOZONER" style="text;html=1;align=left;verticalAlign=middle;fontColor=#0F172A;fontSize=10.5;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="32" y="1093" width="290" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="296" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#A8C98A;strokeColor=#4A6B35;strokeWidth=1.3;" vertex="1" parent="layer_labels">
+          <mxGeometry x="32" y="1121" width="22" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="297" value="Græsarmering (P-plads, 3 biler)" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1119" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="298" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DDD6C5;strokeColor=#9E9580;strokeWidth=1.3;" vertex="1" parent="layer_labels">
+          <mxGeometry x="32" y="1149" width="22" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="299" value="Adgangsvej med løse sten" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1147" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="300" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CFD4D8;strokeColor=#64748B;strokeWidth=1.3;" vertex="1" parent="layer_labels">
+          <mxGeometry x="32" y="1177" width="22" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="301" value="Brede fliser (110 cm / 30 cm græs)" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1175" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="302" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3D444C;strokeColor=#111827;strokeWidth=1.3;" vertex="1" parent="layer_labels">
+          <mxGeometry x="32" y="1205" width="22" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="303" value="BBR-bygninger [LÅST] (Bygn. 1, 3, 4)" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1203" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="304" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.3;" vertex="1" parent="layer_labels">
+          <mxGeometry x="32" y="1233" width="22" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="305" value="BBR Matrikelskel (mod nr. 76)" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1231" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="306" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D97706;strokeColor=#1E293B;strokeWidth=1.2;" vertex="1" parent="layer_labels">
+          <mxGeometry x="35" y="1260" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="307" value="Foto 49–51: SØ-hjørne / have mod hus" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1259" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="308" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#1E293B;strokeWidth=1.2;" vertex="1" parent="layer_labels">
+          <mxGeometry x="35" y="1288" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="309" value="Foto 52–57, 72–73: Gårdsplads mod facade" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1287" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="310" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#1E293B;strokeWidth=1.2;" vertex="1" parent="layer_labels">
+          <mxGeometry x="35" y="1316" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="311" value="Foto 58–65: Gavl, P-plads &amp; indkørsel" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1315" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="312" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#1E293B;strokeWidth=1.2;" vertex="1" parent="layer_labels">
+          <mxGeometry x="35" y="1344" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="313" value="Foto 66–71: Langs husmur &amp; retur" style="text;html=1;align=left;verticalAlign=middle;fontColor=#1E293B;fontSize=9.8;" vertex="1" parent="layer_labels">
+          <mxGeometry x="62" y="1343" width="265" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="314" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1;opacity=95;" vertex="1" parent="layer_labels">
+          <mxGeometry x="353" y="1319" width="330" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="315" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="365" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="316" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="395" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="317" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="425" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="318" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="455" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="319" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="485" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="320" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="515" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="321" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="545" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="322" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="575" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="323" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="605" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="324" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;strokeWidth=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="635" y="1345" width="30" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="325" value="0 m" style="text;html=1;align=center;verticalAlign=middle;fontColor=#0F172A;fontSize=11;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="350" y="1325" width="40" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="326" value="5 m" style="text;html=1;align=center;verticalAlign=middle;fontColor=#0F172A;fontSize=11;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="500" y="1325" width="40" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="327" value="10 m" style="text;html=1;align=center;verticalAlign=middle;fontColor=#0F172A;fontSize=11;fontStyle=1;" vertex="1" parent="layer_labels">
+          <mxGeometry x="650" y="1325" width="40" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="328" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#475569;strokeWidth=1.2;dashed=1;dashPattern=4 4;opacity=45;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="162.1" y="627.0" as="sourcePoint" />
+            <mxPoint x="487.9" y="600.9" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="230.5" y="639.0" />
+              <mxPoint x="238.3" y="631.8" />
+              <mxPoint x="329.8" y="736.8" />
+              <mxPoint x="329.8" y="736.8" />
+              <mxPoint x="508.3" y="721.5" />
+              <mxPoint x="517.3" y="700.5" />
+              <mxPoint x="496.6" y="579.9" />
+              <mxPoint x="720.1" y="611.7" />
+              <mxPoint x="1094.5" y="272.4" />
+              <mxPoint x="1117.6" y="289.2" />
+              <mxPoint x="1125.1" y="282.0" />
+              <mxPoint x="1105.0" y="351.9" />
+              <mxPoint x="1083.4" y="397.5" />
+              <mxPoint x="1029.7" y="218.7" />
+              <mxPoint x="988.3" y="372.3" />
+              <mxPoint x="950.2" y="408.0" />
+              <mxPoint x="837.7" y="463.2" />
+              <mxPoint x="642.4" y="506.4" />
+              <mxPoint x="425.5" y="519.3" />
+              <mxPoint x="485.2" y="590.4" />
+              <mxPoint x="481.6" y="594.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="329" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#D97706;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="162.1" y="627.0" as="sourcePoint" />
+            <mxPoint x="97.6" y="568.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="330" label="" tooltip="IMG_9149.HEIC | Kompas: 175.4° (S) | Linse: 13 mm | GPS: ±3.5 m | 2026:12:22 14:00:20" filnavn="IMG_9149.HEIC" kompasretning="175.4° (S)" braendvidde="13 mm" gps_noejagtighed="±3.5 m" tidspunkt="2026:12:22 14:00:20" lat="55.8236000" lon="9.7813250">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#D97706;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="155.2" y="620.1" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="331" label="49" tooltip="IMG_9149.HEIC | Kompas: 175.4° (S) | Linse: 13 mm | GPS: ±3.5 m | 2026:12:22 14:00:20" filnavn="IMG_9149.HEIC" kompasretning="175.4° (S)" braendvidde="13 mm" gps_noejagtighed="±3.5 m" tidspunkt="2026:12:22 14:00:20" lat="55.8236000" lon="9.7813250">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;fontColor=#D97706;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="73.3" y="545.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="332" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#D97706;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230.5" y="639.0" as="sourcePoint" />
+            <mxPoint x="289.1" y="608.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="333" label="" tooltip="IMG_9150.HEIC | Kompas: 285.8° (VNV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:26" filnavn="IMG_9150.HEIC" kompasretning="285.8° (VNV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:26" lat="55.8236167" lon="9.7813028">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#D97706;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="223.6" y="632.1" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="334" label="50" tooltip="IMG_9150.HEIC | Kompas: 285.8° (VNV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:26" filnavn="IMG_9150.HEIC" kompasretning="285.8° (VNV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:26" lat="55.8236167" lon="9.7813028">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;fontColor=#D97706;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="289.2" y="588.5" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="335" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#D97706;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="238.3" y="631.8" as="sourcePoint" />
+            <mxPoint x="289.3" y="631.3" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="336" label="" tooltip="IMG_9151.HEIC | Kompas: 312.6° (NV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:27" filnavn="IMG_9151.HEIC" kompasretning="312.6° (NV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:27" lat="55.8236167" lon="9.7812972">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#D97706;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="231.4" y="624.9" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="337" label="51" tooltip="IMG_9151.HEIC | Kompas: 312.6° (NV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:27" filnavn="IMG_9151.HEIC" kompasretning="312.6° (NV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:27" lat="55.8236167" lon="9.7812972">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=2;fontColor=#D97706;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="291.1" y="617.9" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="338" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="329.8" y="736.8" as="sourcePoint" />
+            <mxPoint x="375.5" y="662.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="339" label="" tooltip="IMG_9152.HEIC | Kompas: 254.9° (VSV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:35" filnavn="IMG_9152.HEIC" kompasretning="254.9° (VSV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:35" lat="55.8236583" lon="9.7813000">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="322.9" y="729.9" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="340" label="52" tooltip="IMG_9152.HEIC | Kompas: 254.9° (VSV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:35" filnavn="IMG_9152.HEIC" kompasretning="254.9° (VSV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:35" lat="55.8236583" lon="9.7813000">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="370.2" y="636.8" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="341" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="329.8" y="736.8" as="sourcePoint" />
+            <mxPoint x="348.5" y="615.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="342" label="" tooltip="IMG_9153.HEIC | Kompas: 232.0° (SV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:41" filnavn="IMG_9153.HEIC" kompasretning="232.0° (SV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:41" lat="55.8236583" lon="9.7813000">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="322.9" y="729.9" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="343" label="53" tooltip="IMG_9153.HEIC | Kompas: 232.0° (SV) | Linse: 13 mm | GPS: ±4.7 m | 2026:12:22 14:00:41" filnavn="IMG_9153.HEIC" kompasretning="232.0° (SV)" braendvidde="13 mm" gps_noejagtighed="±4.7 m" tidspunkt="2026:12:22 14:00:41" lat="55.8236583" lon="9.7813000">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="337.6" y="587.2" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="344" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="508.3" y="721.5" as="sourcePoint" />
+            <mxPoint x="503.8" y="592.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="345" label="" tooltip="IMG_9154.HEIC | Kompas: 221.2° (SV) | Linse: 13 mm | GPS: ±19.0 m | 2026:12:22 14:00:48" filnavn="IMG_9154.HEIC" kompasretning="221.2° (SV)" braendvidde="13 mm" gps_noejagtighed="±19.0 m" tidspunkt="2026:12:22 14:00:48" lat="55.8236917" lon="9.7812250">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="501.4" y="714.6" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="346" label="54" tooltip="IMG_9154.HEIC | Kompas: 221.2° (SV) | Linse: 13 mm | GPS: ±19.0 m | 2026:12:22 14:00:48" filnavn="IMG_9154.HEIC" kompasretning="221.2° (SV)" braendvidde="13 mm" gps_noejagtighed="±19.0 m" tidspunkt="2026:12:22 14:00:48" lat="55.8236917" lon="9.7812250">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="490.1" y="564.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="347" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="517.3" y="700.5" as="sourcePoint" />
+            <mxPoint x="507.4" y="644.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="348" label="" tooltip="IMG_9155.HEIC | Kompas: 213.2° (SSV) | Linse: 13 mm | GPS: ±11.5 m | 2026:12:22 14:00:53" filnavn="IMG_9155.HEIC" kompasretning="213.2° (SSV)" braendvidde="13 mm" gps_noejagtighed="±11.5 m" tidspunkt="2026:12:22 14:00:53" lat="55.8236889" lon="9.7812139">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="510.4" y="693.6" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="349" label="55" tooltip="IMG_9155.HEIC | Kompas: 213.2° (SSV) | Linse: 13 mm | GPS: ±11.5 m | 2026:12:22 14:00:53" filnavn="IMG_9155.HEIC" kompasretning="213.2° (SSV)" braendvidde="13 mm" gps_noejagtighed="±11.5 m" tidspunkt="2026:12:22 14:00:53" lat="55.8236889" lon="9.7812139">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="491.5" y="616.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="350" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="496.6" y="579.9" as="sourcePoint" />
+            <mxPoint x="565.7" y="532.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="351" label="" tooltip="IMG_9156.HEIC | Kompas: 278.6° (V) | Linse: 13 mm | GPS: ±8.9 m | 2026:12:22 14:01:00" filnavn="IMG_9156.HEIC" kompasretning="278.6° (V)" braendvidde="13 mm" gps_noejagtighed="±8.9 m" tidspunkt="2026:12:22 14:01:00" lat="55.8236583" lon="9.7811778">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="489.7" y="573.0" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="352" label="56" tooltip="IMG_9156.HEIC | Kompas: 278.6° (V) | Linse: 13 mm | GPS: ±8.9 m | 2026:12:22 14:01:00" filnavn="IMG_9156.HEIC" kompasretning="278.6° (V)" braendvidde="13 mm" gps_noejagtighed="±8.9 m" tidspunkt="2026:12:22 14:01:00" lat="55.8236583" lon="9.7811778">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="564.8" y="510.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="353" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720.1" y="611.7" as="sourcePoint" />
+            <mxPoint x="768.8" y="536.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="354" label="" tooltip="IMG_9157.HEIC | Kompas: 256.0° (VSV) | Linse: 13 mm | GPS: ±9.3 m | 2026:12:22 14:01:08" filnavn="IMG_9157.HEIC" kompasretning="256.0° (VSV)" braendvidde="13 mm" gps_noejagtighed="±9.3 m" tidspunkt="2026:12:22 14:01:08" lat="55.8237111" lon="9.7811028">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="713.2" y="604.8" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="355" label="57" tooltip="IMG_9157.HEIC | Kompas: 256.0° (VSV) | Linse: 13 mm | GPS: ±9.3 m | 2026:12:22 14:01:08" filnavn="IMG_9157.HEIC" kompasretning="256.0° (VSV)" braendvidde="13 mm" gps_noejagtighed="±9.3 m" tidspunkt="2026:12:22 14:01:08" lat="55.8237111" lon="9.7811028">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="763.7" y="510.2" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="356" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1094.5" y="272.4" as="sourcePoint" />
+            <mxPoint x="1010.0" y="233.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="357" label="" tooltip="IMG_9158.HEIC | Kompas: 158.0° (SSØ) | Linse: 13 mm | GPS: ±7.3 m | 2026:12:22 14:01:26" filnavn="IMG_9158.HEIC" kompasretning="158.0° (SSØ)" braendvidde="13 mm" gps_noejagtighed="±7.3 m" tidspunkt="2026:12:22 14:01:26" lat="55.8237139" lon="9.7808333">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1087.6" y="265.5" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="358" label="58" tooltip="IMG_9158.HEIC | Kompas: 158.0° (SSØ) | Linse: 13 mm | GPS: ±7.3 m | 2026:12:22 14:01:26" filnavn="IMG_9158.HEIC" kompasretning="158.0° (SSØ)" braendvidde="13 mm" gps_noejagtighed="±7.3 m" tidspunkt="2026:12:22 14:01:26" lat="55.8237139" lon="9.7808333">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="983.2" y="214.0" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="359" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1117.6" y="289.2" as="sourcePoint" />
+            <mxPoint x="979.9" y="280.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="360" label="" tooltip="IMG_9159.HEIC | Kompas: 136.9° (SØ) | Linse: 13 mm | GPS: ±6.5 m | 2026:12:22 14:01:29" filnavn="IMG_9159.HEIC" kompasretning="136.9° (SØ)" braendvidde="13 mm" gps_noejagtighed="±6.5 m" tidspunkt="2026:12:22 14:01:29" lat="55.8237222" lon="9.7808306">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1110.7" y="282.3" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="361" label="59" tooltip="IMG_9159.HEIC | Kompas: 136.9° (SØ) | Linse: 13 mm | GPS: ±6.5 m | 2026:12:22 14:01:29" filnavn="IMG_9159.HEIC" kompasretning="136.9° (SØ)" braendvidde="13 mm" gps_noejagtighed="±6.5 m" tidspunkt="2026:12:22 14:01:29" lat="55.8237222" lon="9.7808306">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="951.7" y="266.2" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="362" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1125.1" y="282.0" as="sourcePoint" />
+            <mxPoint x="1059.1" y="284.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="363" label="" tooltip="IMG_9160.HEIC | Kompas: 131.1° (SØ) | Linse: 13 mm | GPS: ±6.1 m | 2026:12:22 14:01:31" filnavn="IMG_9160.HEIC" kompasretning="131.1° (SØ)" braendvidde="13 mm" gps_noejagtighed="±6.1 m" tidspunkt="2026:12:22 14:01:31" lat="55.8237222" lon="9.7808250">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1118.2" y="275.1" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="364" label="60" tooltip="IMG_9160.HEIC | Kompas: 131.1° (SØ) | Linse: 13 mm | GPS: ±6.1 m | 2026:12:22 14:01:31" filnavn="IMG_9160.HEIC" kompasretning="131.1° (SØ)" braendvidde="13 mm" gps_noejagtighed="±6.1 m" tidspunkt="2026:12:22 14:01:31" lat="55.8237222" lon="9.7808250">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1031.0" y="271.8" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="365" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1105.0" y="351.9" as="sourcePoint" />
+            <mxPoint x="1009.0" y="376.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="366" label="" tooltip="IMG_9161.HEIC | Kompas: 119.2° (ØSØ) | Linse: 13 mm | GPS: ±5.7 m | 2026:12:22 14:01:34" filnavn="IMG_9161.HEIC" kompasretning="119.2° (ØSØ)" braendvidde="13 mm" gps_noejagtighed="±5.7 m" tidspunkt="2026:12:22 14:01:34" lat="55.8237333" lon="9.7808583">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1098.1" y="345.0" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="367" label="61" tooltip="IMG_9161.HEIC | Kompas: 119.2° (ØSØ) | Linse: 13 mm | GPS: ±5.7 m | 2026:12:22 14:01:34" filnavn="IMG_9161.HEIC" kompasretning="119.2° (ØSØ)" braendvidde="13 mm" gps_noejagtighed="±5.7 m" tidspunkt="2026:12:22 14:01:34" lat="55.8237333" lon="9.7808583">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="981.2" y="366.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="368" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1083.4" y="397.5" as="sourcePoint" />
+            <mxPoint x="1062.2" y="485.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="369" label="" tooltip="IMG_9162.HEIC | Kompas: 56.9° (ØNØ) | Linse: 13 mm | GPS: ±5.4 m | 2026:12:22 14:01:36" filnavn="IMG_9162.HEIC" kompasretning="56.9° (ØNØ)" braendvidde="13 mm" gps_noejagtighed="±5.4 m" tidspunkt="2026:12:22 14:01:36" lat="55.8237389" lon="9.7808833">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1076.5" y="390.6" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="370" label="62" tooltip="IMG_9162.HEIC | Kompas: 56.9° (ØNØ) | Linse: 13 mm | GPS: ±5.4 m | 2026:12:22 14:01:36" filnavn="IMG_9162.HEIC" kompasretning="56.9° (ØNØ)" braendvidde="13 mm" gps_noejagtighed="±5.4 m" tidspunkt="2026:12:22 14:01:36" lat="55.8237389" lon="9.7808833">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1045.5" y="486.3" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="371" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1029.7" y="218.7" as="sourcePoint" />
+            <mxPoint x="1009.6" y="268.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="372" label="" tooltip="IMG_9163.HEIC | Kompas: 65.1° (ØNØ) | Linse: 13 mm | GPS: ±4.5 m | 2026:12:22 14:01:44" filnavn="IMG_9163.HEIC" kompasretning="65.1° (ØNØ)" braendvidde="13 mm" gps_noejagtighed="±4.5 m" tidspunkt="2026:12:22 14:01:44" lat="55.8236889" lon="9.7808389">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="1022.8" y="211.8" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="373" label="63" tooltip="IMG_9163.HEIC | Kompas: 65.1° (ØNØ) | Linse: 13 mm | GPS: ±4.5 m | 2026:12:22 14:01:44" filnavn="IMG_9163.HEIC" kompasretning="65.1° (ØNØ)" braendvidde="13 mm" gps_noejagtighed="±4.5 m" tidspunkt="2026:12:22 14:01:44" lat="55.8236889" lon="9.7808389">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="990.8" y="269.6" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="374" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="988.3" y="372.3" as="sourcePoint" />
+            <mxPoint x="977.6" y="470.7" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="375" label="" tooltip="IMG_9164.HEIC | Kompas: 49.4° (NØ) | Linse: 13 mm | GPS: ±4.0 m | 2026:12:22 14:01:52" filnavn="IMG_9164.HEIC" kompasretning="49.4° (NØ)" braendvidde="13 mm" gps_noejagtighed="±4.0 m" tidspunkt="2026:12:22 14:01:52" lat="55.8237139" lon="9.7809111">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="981.4" y="365.4" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="376" label="64" tooltip="IMG_9164.HEIC | Kompas: 49.4° (NØ) | Linse: 13 mm | GPS: ±4.0 m | 2026:12:22 14:01:52" filnavn="IMG_9164.HEIC" kompasretning="49.4° (NØ)" braendvidde="13 mm" gps_noejagtighed="±4.0 m" tidspunkt="2026:12:22 14:01:52" lat="55.8237139" lon="9.7809111">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="962.8" y="472.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="377" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#7C3AED;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="950.2" y="408.0" as="sourcePoint" />
+            <mxPoint x="860.2" y="410.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="378" label="" tooltip="IMG_9165.HEIC | Kompas: 131.7° (SØ) | Linse: 13 mm | GPS: ±3.8 m | 2026:12:22 14:01:57" filnavn="IMG_9165.HEIC" kompasretning="131.7° (SØ)" braendvidde="13 mm" gps_noejagtighed="±3.8 m" tidspunkt="2026:12:22 14:01:57" lat="55.8237139" lon="9.7809389">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#7C3AED;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="943.3" y="401.1" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="379" label="65" tooltip="IMG_9165.HEIC | Kompas: 131.7° (SØ) | Linse: 13 mm | GPS: ±3.8 m | 2026:12:22 14:01:57" filnavn="IMG_9165.HEIC" kompasretning="131.7° (SØ)" braendvidde="13 mm" gps_noejagtighed="±3.8 m" tidspunkt="2026:12:22 14:01:57" lat="55.8237139" lon="9.7809389">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=2;fontColor=#7C3AED;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="832.0" y="397.7" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="380" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#0284C7;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="837.7" y="463.2" as="sourcePoint" />
+            <mxPoint x="778.0" y="469.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="381" label="" tooltip="IMG_9166.HEIC | Kompas: 127.6° (SØ) | Linse: 13 mm | GPS: ±3.6 m | 2026:12:22 14:02:03" filnavn="IMG_9166.HEIC" kompasretning="127.6° (SØ)" braendvidde="13 mm" gps_noejagtighed="±3.6 m" tidspunkt="2026:12:22 14:02:03" lat="55.8237028" lon="9.7810028">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="830.8" y="456.3" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="382" label="66" tooltip="IMG_9166.HEIC | Kompas: 127.6° (SØ) | Linse: 13 mm | GPS: ±3.6 m | 2026:12:22 14:02:03" filnavn="IMG_9166.HEIC" kompasretning="127.6° (SØ)" braendvidde="13 mm" gps_noejagtighed="±3.6 m" tidspunkt="2026:12:22 14:02:03" lat="55.8237028" lon="9.7810028">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=2;fontColor=#0284C7;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="749.9" y="457.3" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="383" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#0284C7;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="642.4" y="506.4" as="sourcePoint" />
+            <mxPoint x="570.3" y="549.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="384" label="" tooltip="IMG_9167.HEIC | Kompas: 102.4° (ØSØ) | Linse: 13 mm | GPS: ±3.2 m | 2026:12:22 14:02:12" filnavn="IMG_9167.HEIC" kompasretning="102.4° (ØSØ)" braendvidde="13 mm" gps_noejagtighed="±3.2 m" tidspunkt="2026:12:22 14:02:12" lat="55.8236722" lon="9.7810944">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="635.5" y="499.5" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="385" label="67" tooltip="IMG_9167.HEIC | Kompas: 102.4° (ØSØ) | Linse: 13 mm | GPS: ±3.2 m | 2026:12:22 14:02:12" filnavn="IMG_9167.HEIC" kompasretning="102.4° (ØSØ)" braendvidde="13 mm" gps_noejagtighed="±3.2 m" tidspunkt="2026:12:22 14:02:12" lat="55.8236722" lon="9.7810944">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=2;fontColor=#0284C7;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="544.2" y="544.0" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="386" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#0284C7;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425.5" y="519.3" as="sourcePoint" />
+            <mxPoint x="343.3" y="536.4" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="387" label="" tooltip="IMG_9168.HEIC | Kompas: 121.5° (ØSØ) | Linse: 13 mm | GPS: ±3.4 m | 2026:12:22 14:02:19" filnavn="IMG_9168.HEIC" kompasretning="121.5° (ØSØ)" braendvidde="13 mm" gps_noejagtighed="±3.4 m" tidspunkt="2026:12:22 14:02:19" lat="55.8236306" lon="9.7811833">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="418.6" y="512.4" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="388" label="68" tooltip="IMG_9168.HEIC | Kompas: 121.5° (ØSØ) | Linse: 13 mm | GPS: ±3.4 m | 2026:12:22 14:02:19" filnavn="IMG_9168.HEIC" kompasretning="121.5° (ØSØ)" braendvidde="13 mm" gps_noejagtighed="±3.4 m" tidspunkt="2026:12:22 14:02:19" lat="55.8236306" lon="9.7811833">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=2;fontColor=#0284C7;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="315.4" y="526.3" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="389" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#0284C7;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485.2" y="590.4" as="sourcePoint" />
+            <mxPoint x="471.6" y="676.3" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="390" label="" tooltip="IMG_9169.HEIC | Kompas: 52.2° (NØ) | Linse: 13 mm | GPS: ±4.1 m | 2026:12:22 14:02:25" filnavn="IMG_9169.HEIC" kompasretning="52.2° (NØ)" braendvidde="13 mm" gps_noejagtighed="±4.1 m" tidspunkt="2026:12:22 14:02:25" lat="55.8236583" lon="9.7811861">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="478.3" y="583.5" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="391" label="69" tooltip="IMG_9169.HEIC | Kompas: 52.2° (NØ) | Linse: 13 mm | GPS: ±4.1 m | 2026:12:22 14:02:25" filnavn="IMG_9169.HEIC" kompasretning="52.2° (NØ)" braendvidde="13 mm" gps_noejagtighed="±4.1 m" tidspunkt="2026:12:22 14:02:25" lat="55.8236583" lon="9.7811861">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=2;fontColor=#0284C7;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="456.0" y="677.9" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="392" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#0284C7;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="481.6" y="594.0" as="sourcePoint" />
+            <mxPoint x="426.6" y="640.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="393" label="" tooltip="IMG_9170.HEIC | Kompas: 93.0° (Ø) | Linse: 13 mm | GPS: ±4.5 m | 2026:12:22 14:02:27" filnavn="IMG_9170.HEIC" kompasretning="93.0° (Ø)" braendvidde="13 mm" gps_noejagtighed="±4.5 m" tidspunkt="2026:12:22 14:02:27" lat="55.8236583" lon="9.7811889">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="474.7" y="587.1" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="394" label="70" tooltip="IMG_9170.HEIC | Kompas: 93.0° (Ø) | Linse: 13 mm | GPS: ±4.5 m | 2026:12:22 14:02:27" filnavn="IMG_9170.HEIC" kompasretning="93.0° (Ø)" braendvidde="13 mm" gps_noejagtighed="±4.5 m" tidspunkt="2026:12:22 14:02:27" lat="55.8236583" lon="9.7811889">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=2;fontColor=#0284C7;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="402.0" y="637.0" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="395" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#0284C7;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="487.9" y="600.9" as="sourcePoint" />
+            <mxPoint x="553.4" y="653.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="396" label="" tooltip="IMG_9171.HEIC | Kompas: 352.0° (N) | Linse: 13 mm | GPS: ±5.8 m | 2026:12:22 14:02:29" filnavn="IMG_9171.HEIC" kompasretning="352.0° (N)" braendvidde="13 mm" gps_noejagtighed="±5.8 m" tidspunkt="2026:12:22 14:02:29" lat="55.8236611" lon="9.7811889">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#0284C7;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="481.0" y="594.0" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="397" label="71" tooltip="IMG_9171.HEIC | Kompas: 352.0° (N) | Linse: 13 mm | GPS: ±5.8 m | 2026:12:22 14:02:29" filnavn="IMG_9171.HEIC" kompasretning="352.0° (N)" braendvidde="13 mm" gps_noejagtighed="±5.8 m" tidspunkt="2026:12:22 14:02:29" lat="55.8236611" lon="9.7811889">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;strokeWidth=2;fontColor=#0284C7;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="551.9" y="649.7" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="398" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="607.6" y="895.5" as="sourcePoint" />
+            <mxPoint x="604.7" y="805.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="399" label="" tooltip="IMG_9172.HEIC | Kompas: 221.4° (SV) | Linse: 26 mm | GPS: ±12.1 m | 2026:12:22 14:05:37" filnavn="IMG_9172.HEIC" kompasretning="221.4° (SV)" braendvidde="26 mm" gps_noejagtighed="±12.1 m" tidspunkt="2026:12:22 14:05:37" lat="55.8237500" lon="9.7812500">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="600.7" y="888.6" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="400" label="72" tooltip="IMG_9172.HEIC | Kompas: 221.4° (SV) | Linse: 26 mm | GPS: ±12.1 m | 2026:12:22 14:05:37" filnavn="IMG_9172.HEIC" kompasretning="221.4° (SV)" braendvidde="26 mm" gps_noejagtighed="±12.1 m" tidspunkt="2026:12:22 14:05:37" lat="55.8237500" lon="9.7812500">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="591.0" y="777.4" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="401" value="" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#DC2626;strokeWidth=2.4;opacity=90;" edge="1" parent="layer_photos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380.5" y="752.7" as="sourcePoint" />
+            <mxPoint x="380.7" y="722.7" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object id="402" label="" tooltip="IMG_9173.HEIC | Kompas: 223.7° (SV) | Linse: 26 mm | GPS: ±3.5 m | 2026:12:22 14:05:44" filnavn="IMG_9173.HEIC" kompasretning="223.7° (SV)" braendvidde="26 mm" gps_noejagtighed="±3.5 m" tidspunkt="2026:12:22 14:05:44" lat="55.8236722" lon="9.7812861">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#DC2626;strokeColor=#FFFFFF;strokeWidth=1.8;" vertex="1" parent="layer_photos">
+            <mxGeometry x="373.6" y="745.8" width="13.8" height="13.8" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="403" label="73" tooltip="IMG_9173.HEIC | Kompas: 223.7° (SV) | Linse: 26 mm | GPS: ±3.5 m | 2026:12:22 14:05:44" filnavn="IMG_9173.HEIC" kompasretning="223.7° (SV)" braendvidde="26 mm" gps_noejagtighed="±3.5 m" tidspunkt="2026:12:22 14:05:44" lat="55.8236722" lon="9.7812861">
+          <mxCell style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontColor=#DC2626;fontSize=9.5;fontStyle=1;" vertex="1" parent="layer_photos">
+            <mxGeometry x="367.7" y="694.5" width="26.4" height="26.4" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
